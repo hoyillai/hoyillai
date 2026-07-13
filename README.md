@@ -22,13 +22,13 @@ The core product remains closed source. The public surface is deliberately small
 
 ### [Ouso Connect →](https://github.com/Ouso-ai/Ouso-Connect)
 
-An open, transport-neutral protocol for trustworthy, bidirectional interaction between AI systems and digital or physical systems.
+An [Apache-2.0](https://github.com/Ouso-ai/Ouso-Connect/blob/main/LICENSE), transport-neutral protocol for trustworthy, bidirectional interaction between AI systems and digital or physical systems.
 
 `Apache-2.0` &nbsp; `protocol` &nbsp; `TypeScript SDK` &nbsp; `conformance kit`
 
 ### [Ouso Code →](https://github.com/Ouso-ai/Ouso-Code)
 
-Source-available, persistent, local, cross-editor coding memory over MCP — one memory across Cursor, Claude Code, Codex, and Windsurf.
+[Source-available](https://github.com/Ouso-ai/Ouso-Code/blob/main/LICENSE.md), persistent, local, cross-editor coding memory over MCP — one memory across Cursor, Claude Code, Codex, and Windsurf.
 
 `source-available` &nbsp; `local-first` &nbsp; `MCP` &nbsp; `cross-editor`
 
