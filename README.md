@@ -16,21 +16,23 @@
 
 I’m the founder of [Ouso](https://ouso.ai), building memory infrastructure for AI agents that should not reset between sessions, tools, or environments.
 
-The core product remains closed source. The public surface is deliberately small: one protocol for connecting AI to the world, and one developer tool you can run locally.
+Today’s AI can reason inside a session, but it still loses context across time and struggles to carry intent safely into action. Ouso is the continuity layer: memory, current state, and verified outcomes in one system.
 
-## Two public projects
+Most product work is private while we prepare clear release, security, licensing, and support boundaries.
 
-### [Ouso Connect →](https://github.com/Ouso-ai/Ouso-Connect)
+## In private preview
 
-An [Apache-2.0](https://github.com/Ouso-ai/Ouso-Connect/blob/main/LICENSE), transport-neutral protocol for trustworthy, bidirectional interaction between AI systems and digital or physical systems.
+### Ouso Connect
 
-`Apache-2.0` &nbsp; `protocol` &nbsp; `TypeScript SDK` &nbsp; `conformance kit`
+A transport-neutral protocol for trustworthy, bidirectional interaction between AI systems and digital or physical systems.
 
-### [Ouso Code →](https://github.com/Ouso-ai/Ouso-Code)
+`private preview` &nbsp; `protocol` &nbsp; `digital + physical systems` &nbsp; `verified action`
 
-[Source-available](https://github.com/Ouso-ai/Ouso-Code/blob/main/LICENSE.md), persistent, local, cross-editor coding memory over MCP — one memory across Cursor, Claude Code, Codex, and Windsurf.
+### Ouso Code
 
-`source-available` &nbsp; `local-first` &nbsp; `MCP` &nbsp; `cross-editor`
+Persistent, local, cross-editor coding memory over MCP — one working context across Cursor, Claude Code, Codex, and Windsurf.
+
+`private preview` &nbsp; `local-first` &nbsp; `MCP` &nbsp; `cross-editor memory`
 
 ## The system view
 
@@ -39,3 +41,5 @@ memory  →  current state  →  decision  →  action  →  verified outcome
 ```
 
 Most of my work sits behind private repositories by design. When I publish something, the goal is for it to be inspectable, runnable, and honest about its boundaries.
+
+I’m speaking with design partners who are building long-running agents. [Request early access](https://ouso.ai/request-access) or follow [Ouso on LinkedIn](https://www.linkedin.com/company/ouso).
