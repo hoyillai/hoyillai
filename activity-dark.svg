@@ -39,22 +39,22 @@
 <rect x="647.00" y="93.00" width="127.00" height="6" rx="3" fill="#30363d"/>
 <rect x="647.00" y="93.00" width="127.00" height="6" rx="3" fill="#3fb950"/>
 <text x="828" y="101" fill="#f0f6fc" font-size="13.5" font-weight="600" text-anchor="end">465</text>
-<rect x="4.00" y="126.00" width="483.31" height="6" rx="1.7" fill="#3572a5"/>
-<rect x="488.71" y="126.00" width="291.33" height="6" rx="1.7" fill="#f05138"/>
-<rect x="781.43" y="126.00" width="24.35" height="6" rx="1.7" fill="#e6a226"/>
-<rect x="807.19" y="126.00" width="10.49" height="6" rx="1.7" fill="#6eae76"/>
-<rect x="819.08" y="126.00" width="3.19" height="6" rx="1.7" fill="#389ad6"/>
-<rect x="823.67" y="126.00" width="2.93" height="6" rx="1.7" fill="#dfb317"/>
+<rect x="4.00" y="126.00" width="494.14" height="6" rx="1.7" fill="#3572a5"/>
+<rect x="499.54" y="126.00" width="281.98" height="6" rx="1.7" fill="#f05138"/>
+<rect x="782.92" y="126.00" width="23.53" height="6" rx="1.7" fill="#e6a226"/>
+<rect x="807.85" y="126.00" width="10.11" height="6" rx="1.7" fill="#6eae76"/>
+<rect x="819.36" y="126.00" width="3.04" height="6" rx="1.7" fill="#389ad6"/>
+<rect x="823.80" y="126.00" width="2.80" height="6" rx="1.7" fill="#dfb317"/>
 <circle cx="8.00" cy="152.8" r="4" fill="#3572a5"/>
-<text x="18.0" y="157" font-size="13" fill="#f0f6fc" font-weight="550">Python<tspan dx="5" fill="#a1adb9" font-weight="400">58.8%</tspan></text>
+<text x="18.0" y="157" font-size="13" fill="#f0f6fc" font-weight="550">Python<tspan dx="5" fill="#a1adb9" font-weight="400">60.1%</tspan></text>
 <circle cx="152.60" cy="152.8" r="4" fill="#f05138"/>
-<text x="162.6" y="157" font-size="13" fill="#f0f6fc" font-weight="550">Swift<tspan dx="5" fill="#a1adb9" font-weight="400">35.5%</tspan></text>
+<text x="162.6" y="157" font-size="13" fill="#f0f6fc" font-weight="550">Swift<tspan dx="5" fill="#a1adb9" font-weight="400">34.4%</tspan></text>
 <circle cx="290.11" cy="152.8" r="4" fill="#e6a226"/>
-<text x="300.1" y="157" font-size="13" fill="#f0f6fc" font-weight="550">HTML<tspan dx="5" fill="#a1adb9" font-weight="400">3.1%</tspan></text>
+<text x="300.1" y="157" font-size="13" fill="#f0f6fc" font-weight="550">HTML<tspan dx="5" fill="#a1adb9" font-weight="400">3.0%</tspan></text>
 <circle cx="413.45" cy="152.8" r="4" fill="#6eae76"/>
 <text x="423.4" y="157" font-size="13" fill="#f0f6fc" font-weight="550">Shell<tspan dx="5" fill="#a1adb9" font-weight="400">1.4%</tspan></text>
 <circle cx="543.87" cy="152.8" r="4" fill="#389ad6"/>
-<text x="553.9" y="157" font-size="13" fill="#f0f6fc" font-weight="550">Dockerfile<tspan dx="5" fill="#a1adb9" font-weight="400">0.6%</tspan></text>
+<text x="553.9" y="157" font-size="13" fill="#f0f6fc" font-weight="550">Dockerfile<tspan dx="5" fill="#a1adb9" font-weight="400">0.5%</tspan></text>
 <circle cx="709.73" cy="152.8" r="4" fill="#dfb317"/>
 <text x="719.7" y="157" font-size="13" fill="#f0f6fc" font-weight="550">JavaScript<tspan dx="5" fill="#a1adb9" font-weight="400">0.5%</tspan></text>
 </svg>
